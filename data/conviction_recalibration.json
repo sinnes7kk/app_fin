@@ -71,7 +71,7 @@
         "mass_proxy": 0.05,
         "oi_change_proxy": 0.05
       },
-      "oos_spearman": -0.06693855373691973,
+      "oos_spearman": -0.06693855373691972,
       "oos_spearman_legacy": -0.0833044486084119,
       "accept": false,
       "confidence": "high",
@@ -91,8 +91,8 @@
         "mass_proxy": 0.05,
         "oi_change_proxy": 0.05
       },
-      "oos_spearman": 0.06914916399766177,
-      "oos_spearman_legacy": 0.10057664450440214,
+      "oos_spearman": 0.06914916399766174,
+      "oos_spearman_legacy": 0.10057664450440218,
       "accept": false,
       "confidence": "high",
       "reason": "tight_threshold_unmet (need spearman>=0.10 and lift>=0.05, got new=0.069, legacy=0.101)",
@@ -111,8 +111,8 @@
         "mass_proxy": 0.05,
         "oi_change_proxy": 0.05
       },
-      "oos_spearman": -0.09755117799458689,
-      "oos_spearman_legacy": -0.17010756515128722,
+      "oos_spearman": -0.09755117799458693,
+      "oos_spearman_legacy": -0.17010756515128725,
       "accept": false,
       "confidence": "high",
       "reason": "tight_threshold_unmet (need spearman>=0.10 and lift>=0.05, got new=-0.098, legacy=-0.170)",
